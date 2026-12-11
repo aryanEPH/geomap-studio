@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GeoMap — Geospatial Studio | Understanding Earth, Spatially</title>
+  <meta name="description" content="Independent geospatial mapping studio in India focused on GIS cartography, spatial data processing, and geological visualisation.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Montserrat:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Coordinate Grid Subtle Overlay -->
+  <div class="topo-bg" aria-hidden="true"></div>
+
+  <!-- Header & Navigation -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#home" class="brand-mark" aria-label="GeoMap Geospatial Studio Home">
+        <svg class="brand-emblem" width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect x="1" y="1" width="34" height="34" rx="4" stroke="#142D38" stroke-width="1.5" fill="#F4F2EC"/>
+          <path d="M6 25C10 21 14 23 18 17C22 11 26 14 30 9" stroke="#142D38" stroke-width="1.5" stroke-linecap="round"/>
+          <path d="M6 29C11 26 15 27 20 22C24 18 27 20 30 16" stroke="#D5A65D" stroke-width="1.5" stroke-linecap="round"/>
+          <circle cx="18" cy="17" r="2.5" fill="#D5A65D" stroke="#142D38" stroke-width="1.2"/>
+          <path d="M18 4V7M18 29V32M4 18H7M29 18H32" stroke="#142D38" stroke-width="1" opacity="0.4"/>
+        </svg>
+        <div class="brand-text">
+          <span class="brand-title">GEOMAP</span>
+          <span class="brand-subtitle">GEOSPATIAL STUDIO</span>
+        </div>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary Navigation">
+        <ul>
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#services" class="nav-link">Services</a></li>
+          <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#contact" class="nav-link nav-cta">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. HOME / HERO SECTION -->
+    <section id="home" class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="meta-badge">
+            <span class="mono">GIS • CARTOGRAPHY • GEOLOGICAL VISUALISATION</span>
+          </div>
+          <h1>GEOMAP — Geospatial Studio</h1>
+          <p class="hero-tagline">Understanding Earth, Spatially.</p>
+          <p class="hero-lead">
+            GeoMap is an independent geospatial mapping studio focused on GIS cartography, spatial data processing and geological visualisation.
+          </p>
+          <p class="hero-body">
+            We work with geographic datasets to transform spatial information into clear, structured and useful maps.
+          </p>
+
+          <div class="approach-box">
+            <span class="approach-label mono">OUR APPROACH</span>
+            <p>Every project begins with reliable datasets, transparent methodology and careful cartographic presentation.</p>
+            <p class="practice-note">Independent geospatial practice. Based in India.</p>
+          </div>
+
+          <div class="hero-actions">
+            <a href="#portfolio" class="btn btn-primary">View Portfolio Projects</a>
+            <a href="#services" class="btn btn-secondary">Services &amp; Rates</a>
+          </div>
+        </div>
+
+        <!-- Featured Cartographic Plate Visual -->
+        <aside class="hero-visual" aria-label="Featured Cartographic Specimen">
+          <div class="map-plate">
+            <div class="plate-header">
+              <span class="mono">PLATE 00 // SPECIMEN</span>
+              <span class="mono">CRS: EPSG:4326</span>
+            </div>
+            <div class="plate-canvas">
+              <svg viewBox="0 0 420 340" class="specimen-svg" role="img" aria-label="Contour lines and geological cross-section illustration">
+                <!-- Graticule Grid -->
+                <g stroke="#142D38" stroke-opacity="0.1" stroke-width="0.75">
+                  <line x1="70" y1="0" x2="70" y2="340"/>
+                  <line x1="140" y1="0" x2="140" y2="340"/>
+                  <line x1="210" y1="0" x2="210" y2="340"/>
+                  <line x1="280" y1="0" x2="280" y2="340"/>
+                  <line x1="350" y1="0" x2="350" y2="340"/>
+                  <line x1="0" y1="68" x2="420" y2="68"/>
+                  <line x1="0" y1="136" x2="420" y2="136"/>
+                  <line x1="0" y1="204" x2="420" y2="204"/>
+                  <line x1="0" y1="272" x2="420" y2="272"/>
+                </g>
+
+                <!-- Lithological Polygons -->
+                <path d="M25,280 Q110,235 190,260 T390,220 L390,315 L25,315 Z" fill="#D5A65D" fill-opacity="0.18" stroke="#D5A65D" stroke-width="1.2"/>
+                <path d="M25,220 C95,180 165,205 245,155 C315,110 355,140 390,115" fill="none" stroke="#142D38" stroke-width="1.5" stroke-dasharray="5 3"/>
+
+                <!-- Topographic Contour Loops -->
+                <path d="M90,165 C90,105 170,70 245,85 C315,100 345,155 310,200 C275,245 175,235 125,210 C95,195 90,185 90,165 Z" fill="#142D38" fill-opacity="0.04" stroke="#142D38" stroke-width="1.3"/>
+                <path d="M125,162 C125,120 180,95 235,105 C285,115 305,155 280,185 C255,215 185,208 148,190 C130,180 125,172 125,162 Z" fill="#142D38" fill-opacity="0.06" stroke="#142D38" stroke-width="1.1"/>
+                <path d="M160,158 C160,134 195,120 228,125 C260,130 272,152 256,170 C240,188 198,184 174,173 C163,167 160,163 160,158 Z" fill="#D5A65D" fill-opacity="0.25" stroke="#142D38" stroke-width="1.1"/>
+                <path d="M192,154 C192,144 208,139 222,141 C236,143 240,152 233,159 C226,166 208,164 198,160 Z" fill="#D5A65D" fill-opacity="0.55" stroke="#142D38" stroke-width="1"/>
+
+                <!-- Drainage / River Line -->
+                <path d="M215,152 C210,180 190,210 165,240 C145,265 120,285 88,312" fill="none" stroke="#142D38" stroke-width="1.8" stroke-linecap="round"/>
+
+                <!-- Sample Points -->
+                <circle cx="215" cy="152" r="3.5" fill="#142D38"/>
+                <circle cx="165" cy="240" r="3" fill="#D5A65D" stroke="#142D38" stroke-width="1.2"/>
+                <circle cx="290" cy="142" r="3" fill="#F4F2EC" stroke="#142D38" stroke-width="1.2"/>
+
+                <!-- North Arrow -->
+                <g transform="translate(368, 36)">
+                  <circle cx="0" cy="0" r="14" stroke="#142D38" stroke-width="1" fill="#F4F2EC"/>
+                  <polygon points="0,-10 4,6 0,3 -4,6" fill="#142D38"/>
+                  <text x="0" y="24" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9" fill="#142D38">N</text>
+                </g>
+
+                <!-- Scale Bar -->
+                <g transform="translate(24, 304)">
+                  <rect x="0" y="0" width="30" height="4" fill="#142D38"/>
+                  <rect x="30" y="0" width="30" height="4" fill="#F4F2EC" stroke="#142D38" stroke-width="0.8"/>
+                  <rect x="60" y="0" width="30" height="4" fill="#142D38"/>
+                  <text x="0" y="-4" font-family="JetBrains Mono, monospace" font-size="8" fill="#142D38">0</text>
+                  <text x="45" y="-4" font-family="JetBrains Mono, monospace" font-size="8" fill="#142D38">5</text>
+                  <text x="86" y="-4" font-family="JetBrains Mono, monospace" font-size="8" fill="#142D38">10 km</text>
+                </g>
+              </svg>
+            </div>
+            <div class="plate-footer">
+              <div>
+                <span class="mono label">SCALE</span>
+                <span class="mono val">1:250,000</span>
+              </div>
+              <div>
+                <span class="mono label">FORMAT</span>
+                <span class="mono val">PDF / SVG / QGZ</span>
+              </div>
+              <div>
+                <span class="mono label">STATUS</span>
+                <span class="mono val">INDEPENDENT STUDIO</span>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 2. SERVICES SECTION -->
+    <section id="services" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker mono">01 // SERVICES &amp; PRICING</span>
+          <h2>Focused Geospatial Services</h2>
+          <p class="section-subtitle">
+            Accessible mapping and spatial-data services for students, researchers, and small organisations.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card">
+            <div class="service-top">
+              <span class="service-num mono">S-01</span>
+              <span class="service-price mono">₹300–700</span>
+            </div>
+            <h3>Map Design</h3>
+            <p class="service-deliverable">Publication-ready thematic maps</p>
+            <ul class="service-points">
+              <li>Clean visual hierarchy, legends, scale bars &amp; north arrows</li>
+              <li>Study area location maps for theses and research papers</li>
+              <li>High-resolution PDF &amp; print-ready image exports</li>
+            </ul>
+          </article>
+
+          <article class="service-card">
+            <div class="service-top">
+              <span class="service-num mono">S-02</span>
+              <span class="service-price mono">₹400–1,000</span>
+            </div>
+            <h3>GIS Digitisation</h3>
+            <p class="service-deliverable">Georeferencing and vector digitisation</p>
+            <ul class="service-points">
+              <li>Georeferencing scanned maps, plates, and survey figures</li>
+              <li>Tracing points, lines, and polygons into clean vector layers</li>
+              <li>Delivered as GeoPackage (.gpkg), Shapefile, or GeoJSON</li>
+            </ul>
+          </article>
+
+          <article class="service-card">
+            <div class="service-top">
+              <span class="service-num mono">S-03</span>
+              <span class="service-price mono">₹300–800</span>
+            </div>
+            <h3>Spatial Data Processing</h3>
+            <p class="service-deliverable">Cleaning, conversion, attribute tables</p>
+            <ul class="service-points">
+              <li>CRS reprojection, clipping, dissolving, and topology fixes</li>
+              <li>Format conversion (KML, CSV coordinates, GeoJSON, SHP)</li>
+              <li>Structured attribute table joins and cleanup</li>
+            </ul>
+          </article>
+
+          <article class="service-card featured-service">
+            <div class="service-top">
+              <span class="service-num mono">S-04</span>
+              <span class="service-price mono">₹500–1,500</span>
+            </div>
+            <h3>Geological Visualisation</h3>
+            <p class="service-deliverable">Geological and geomorphological maps</p>
+            <ul class="service-points">
+              <li>Lithological distribution and formation boundary maps</li>
+              <li>DEM-derived slope, aspect, hillshade &amp; drainage overlays</li>
+              <li>Standardised geological legends and colour schemes</li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="scope-notice-grid">
+          <div class="notice-card">
+            <h3 class="mono">PRICING TRANSPARENCY</h3>
+            <p>
+              Listed prices are introductory rates, not fixed flat fees. Final quotes depend on study area extent, source data quality, cartographic complexity, and revision rounds.
+            </p>
+          </div>
+          <div class="notice-card notice-exclusions">
+            <h3 class="mono">INITIAL EXCLUSIONS &amp; SCOPE</h3>
+            <p>
+              Maps are prepared strictly for academic, informational, and research visualisation purposes. GeoMap Studio does <strong>not</strong> offer licensed land-survey certification, legal cadastral boundary certification, or regulated engineering/hydrogeological sign-off.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. PORTFOLIO SECTION -->
+    <section id="portfolio" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker mono">02 // PORTFOLIO</span>
+          <h2>Core Cartographic Projects</h2>
+          <p class="section-subtitle">
+            Each project documents reproducible QGIS workflows, source datasets, CRS selection, findings, and accuracy limitations—never just an image upload.
+          </p>
+        </div>
+
+        <div class="portfolio-filters" role="group" aria-label="Filter portfolio projects by category">
+          <button type="button" class="filter-btn active" data-filter="all">All Projects (5)</button>
+          <button type="button" class="filter-btn" data-filter="cartography">Cartography</button>
+          <button type="button" class="filter-btn" data-filter="geology">Geology &amp; Terrain</button>
+          <button type="button" class="filter-btn" data-filter="hydrology">Hydrology &amp; LULC</button>
+        </div>
+
+        <div class="portfolio-grid" id="portfolio-grid">
+          <!-- Cards populated cleanly by script.js or rendered statically for SEO + progressive enhancement -->
+        </div>
+
+        <!-- Open Data Attribution Strip -->
+        <div class="sources-strip">
+          <span class="mono sources-label">PRIMARY PUBLIC DATA SOURCES:</span>
+          <div class="sources-list">
+            <a href="https://www.naturalearthdata.com/" target="_blank" rel="noopener noreferrer">Natural Earth</a>
+            <a href="https://bhuvan.nrsc.gov.in/" target="_blank" rel="noopener noreferrer">ISRO Bhuvan</a>
+            <a href="https://earthexplorer.usgs.gov/" target="_blank" rel="noopener noreferrer">USGS EarthExplorer</a>
+            <a href="https://www.openstreetmap.org/" target="_blank" rel="noopener noreferrer">OpenStreetMap</a>
+            <a href="https://www.gsi.gov.in/" target="_blank" rel="noopener noreferrer">Geological Survey of India (GSI)</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. ABOUT SECTION -->
+    <section id="about" class="section section-alt">
+      <div class="container about-grid">
+        <div class="about-main">
+          <span class="section-kicker mono">03 // ABOUT THE STUDIO</span>
+          <h2>Scientific, Reproducible Cartography</h2>
+          <p>
+            GeoMap Studio is a solo geospatial practice based in India, founded alongside undergraduate studies in geology. Rather than generic data entry, the studio applies earth-science literacy to GIS digitisation, thematic mapping, and terrain visualisation.
+          </p>
+          <p>
+            Every deliverable is built around transparent source attribution, documented coordinate reference systems, and reproducible project files (<code>.qgz</code>) alongside publication-grade PDF exports.
+          </p>
+
+          <div class="principles-list">
+            <div class="principle-item">
+              <span class="mono num">01</span>
+              <div>
+                <h4>Verified Open Datasets</h4>
+                <p>Working strictly within licensing and attribution terms of Natural Earth, USGS, OSM, ISRO Bhuvan, and GSI.</p>
+              </div>
+            </div>
+            <div class="principle-item">
+              <span class="mono num">02</span>
+              <div>
+                <h4>Reproducible Workflows</h4>
+                <p>Retaining original <code>.qgz</code> files, CRS definitions, and clean attribute schemas for every assignment.</p>
+              </div>
+            </div>
+            <div class="principle-item">
+              <span class="mono num">03</span>
+              <div>
+                <h4>Honest Scope</h4>
+                <p>No inflated agency claims—direct communication, clear limitations, and focused academic/research utility.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <aside class="capabilities-panel">
+          <h3 class="mono">TECHNICAL CAPABILITIES</h3>
+          <div class="cap-group">
+            <h4>Core GIS Software</h4>
+            <ul>
+              <li>QGIS (Vector &amp; Raster Management, Print Layouts)</li>
+              <li>Georeferencing &amp; Manual Vector Digitisation</li>
+              <li>Attribute Table Joins, Cleaning &amp; Filtering</li>
+              <li>CRS Management &amp; Map Projections</li>
+            </ul>
+          </div>
+          <div class="cap-group">
+            <h4>Spatial &amp; Terrain Processing</h4>
+            <ul>
+              <li>Geoprocessing: Buffer, Clip, Intersect, Dissolve</li>
+              <li>DEM Processing: Slope, Aspect &amp; Hillshade</li>
+              <li>Drainage &amp; Watershed Delineation</li>
+              <li>Geological &amp; Geomorphological Symbology</li>
+            </ul>
+          </div>
+          <div class="cap-group">
+            <h4>Developing Roadmap</h4>
+            <ul>
+              <li>Python for GIS (GeoPandas, Rasterio, Shapely)</li>
+              <li>Google Earth Engine (Spectral Indices &amp; LULC)</li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 5. CONTACT SECTION -->
+    <section id="contact" class="section">
+      <div class="container contact-grid">
+        <div class="contact-info">
+          <span class="section-kicker mono">04 // CONTACT &amp; ENQUIRIES</span>
+          <h2>Start a Mapping Project</h2>
+          <p>
+            Looking for assistance with a thesis figure, scanned map digitisation, spatial dataset cleanup, or geological visualisation? Share your study area and dataset details for an introductory quote.
+          </p>
+
+          <div class="contact-details">
+            <div class="contact-row">
+              <span class="mono label">LOCATION</span>
+              <span>India (Remote / Academic &amp; Research Clients)</span>
+            </div>
+            <div class="contact-row">
+              <span class="mono label">EMAIL</span>
+              <a href="mailto:geomap.studio@example.com" id="studio-email-link">geomap.studio@example.com</a>
+            </div>
+            <div class="contact-row">
+              <span class="mono label">WHO WE SERVE</span>
+              <span>Geology students, research scholars, college departments, NGOs &amp; environmental researchers</span>
+            </div>
+          </div>
+        </div>
+
+        <form class="enquiry-form" id="enquiry-form">
+          <div class="form-row">
+            <label for="client-name">Your Name</label>
+            <input type="text" id="client-name" name="name" placeholder="e.g., Dr. Ananya Sharma" required>
+          </div>
+          <div class="form-row">
+            <label for="client-email">Email Address</label>
+            <input type="email" id="client-email" name="email" placeholder="you@institution.edu" required>
+          </div>
+          <div class="form-row two-col">
+            <div>
+              <label for="service-type">Service Required</label>
+              <select id="service-type" name="service" required>
+                <option value="Map Design (₹300–700)">Map Design (₹300–700)</option>
+                <option value="GIS Digitisation (₹400–1,000)">GIS Digitisation (₹400–1,000)</option>
+                <option value="Spatial Data Processing (₹300–800)">Spatial Data Processing (₹300–800)</option>
+                <option value="Geological Visualisation (₹500–1,500)">Geological Visualisation (₹500–1,500)</option>
+              </select>
+            </div>
+            <div>
+              <label for="output-format">Preferred Format</label>
+              <select id="output-format" name="format">
+                <option value="High-Res PDF + PNG">High-Res PDF + PNG</option>
+                <option value="QGIS (.qgz) + GeoPackage">QGIS (.qgz) + GeoPackage</option>
+                <option value="Shapefile / GeoJSON">Shapefile / GeoJSON</option>
+                <option value="Not sure yet">Not sure yet</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-row">
+            <label for="project-brief">Study Area, Data &amp; Requirements</label>
+            <textarea id="project-brief" name="brief" rows="4" placeholder="Describe the region, available files (CSV, scanned map, shapefile), and target deadline..." required></textarea>
+          </div>
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary">Prepare Email Enquiry</button>
+            <button type="button" class="btn btn-secondary" id="copy-brief-btn">Copy Enquiry Text</button>
+          </div>
+          <p class="form-status mono" id="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Project Detail Modal -->
+  <div class="modal-backdrop" id="project-modal" hidden>
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button type="button" class="modal-close" id="modal-close" aria-label="Close project details">&times;</button>
+      <div id="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong class="mono">GEOMAP — GEOSPATIAL STUDIO</strong>
+        <p>Understanding Earth, Spatially. Independent geospatial practice based in India.</p>
+      </div>
+      <div class="footer-meta mono">
+        <span>#142D38 // #D5A65D // #F4F2EC</span>
+        <span>Academic &amp; Informational Cartography Only</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
